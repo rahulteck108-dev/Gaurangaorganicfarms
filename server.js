@@ -1,4 +1,5 @@
 const express = require('express');
+const path = require('path');
 const bodyParser = require('body-parser');
 const cors = require('cors');
 const bcrypt = require('bcryptjs');
@@ -6,6 +7,10 @@ const db = require('./database');
 
 const app = express();
 const PORT = process.env.PORT || 5000;
+// Google Search Console verification
+app.get('/google227abaee7386d1e2.html', (req, res) => {
+    res.sendFile(path.join(__dirname, 'google227abaee7386d1e2.html'));
+});
 
 app.use(cors());
 app.use(bodyParser.json());
