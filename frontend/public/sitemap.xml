@@ -1,0 +1,23 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://gauranga-organic-farm-frontend.onrender.com/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://gauranga-organic-farm-frontend.onrender.com/#home</loc>
+  </url>
+
+  <url>
+    <loc>https://gauranga-organic-farm-frontend.onrender.com/#shop</loc>
+  </url>
+
+  <url>
+    <loc>https://gauranga-organic-farm-frontend.onrender.com/#contact</loc>
+  </url>
+
+</urlset>
